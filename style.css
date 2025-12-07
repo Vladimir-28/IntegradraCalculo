@@ -1,17 +1,7 @@
-body{
-    background:linear-gradient(135deg,#004aad,#00c3ff);
-    font-family:Arial;
-    margin:0;
-   }
-   header{
-    text-align:center;
-    padding:20px;
-    color:white;
-   }
+
+  
    
-   .menu{
-    text-align:center;
-   }
+   
    .menu button{
     margin:4px;
     padding:8px 14px;
@@ -24,7 +14,7 @@ body{
    
    .form{
     background:white;
-    max-width:550px;
+    max-width:1100px;
     margin:10px auto;
     border-radius:18px;
     padding:18px;
@@ -54,4 +44,179 @@ body{
     font-weight:bold;
     margin-top:12px;
    }
+
+   /* ================================
+   DASHBOARD MATEMÁTICO – ESTILO PRO
+   ================================ */
+
+/* Fondo degradado más sutil y elegante */
+body {
+    background: linear-gradient(135deg, #003d82, #00a8e8);
+    font-family: 'Segoe UI', Arial;
+}
+
+/* Encabezado estilo dashboard */
+header {
+    background: rgba(255, 255, 255, 0.14);
+    padding: 25px;
+    border-radius: 20px;
+    margin: 20px auto;
+    width: 90%;
+    backdrop-filter: blur(8px);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    text-align:center;
+    padding:20px;
+    color:white;
+}
+
+/* Título elegante */
+header h1 {
+    margin: 0;
+    font-size: 36px;
+    font-weight: 900;
+    text-shadow: 0 0 6px rgba(255,255,255,0.4);
+}
+
+/* -------------------------------
+   MENÚ LATERAL TIPO DASHBOARD
+   ------------------------------- */
+
+.menu {
+    width: 220px;
+    background: rgba(255, 255, 255, 0.20);
+    backdrop-filter: blur(10px);
+    padding: 20px;
+    border-radius: 25px;
+
+    /* --- Fijo, izquierda, centrado vertical --- */
+    position: fixed;
+    top: 50%;               /* centro vertical */
+    left: 0;                /* pegado al lado izquierdo */
+    transform: translateY(-50%);  /* lo ajusta exactamente al centro */
+
+    box-shadow: 0 6px 20px rgba(0,0,0,0.25);
+}
+
+
+
+.menu button {
+    display: block;
+    width: 100%;
+    margin: 10px 0;
+    padding: 12px;
+    border-radius: 14px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    background: white;
+    color: #004aad;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: 0.25s;
+}
+
+.menu button:hover {
+    background: #ffdf00;
+    transform: scale(1.04);
+    box-shadow: 0 4px 14px rgba(0,0,0,0.2);
+}
+
+/* -------------------------------
+   CONTENEDOR DE CONTROLES
+   Tarjeta elegante para inputs
+   ------------------------------- */
+
    
+
+#controles {
+    margin-left: 270px;
+    margin-top: 30px;
+
+    width: calc(100% - 360px);
+    max-width: 950px;            /* valor idéntico al que usa la gráfica visualmente */
+
+    padding: 25px;
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 22px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.25);
+    animation: aparecer 0.5s ease-out;
+}
+
+
+
+@keyframes aparecer {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.form {
+    margin: 0;
+    background: none !important;
+}
+
+input {
+    padding: 8px;
+    border-radius: 8px;
+    border: 2px solid #004aad;
+    font-weight: bold;
+}
+
+/* -------------------------------
+   GRÁFICA ESTILO PANEL PRINCIPAL
+   ------------------------------- */
+
+#grafica {
+    margin-left: 270px;
+    margin-top: 30px;
+
+    width: calc(100% - 360px);
+    max-width: 950px;           /* mismo límite visual */
+
+    background: white;
+    border-radius: 25px;
+    padding: 16px;
+    height: 580px !important;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.25);
+    animation: fadein 0.6s;
+}
+
+
+@keyframes fadein {
+    from { opacity: 0; transform: scale(0.97); }
+    to { opacity: 1; transform: scale(1); }
+}
+
+/* Resultado matemático destacado */
+.resultado {
+    font-size: 20px;
+    text-align: center;
+    color: #003d82;
+    font-weight: 900;
+}
+
+
+.logoUtez {
+    height: 90px;        /* tamaño */
+    margin-bottom: 10px; /* separación */
+    display: block;
+    margin-left: auto;
+    margin-right: auto;  /* centrada */
+}
+.footer {
+    width: 90%;               /* MISMO ANCHO QUE EL HEADER */
+    margin: 20px auto;        /* CENTRADO EXACTO */
+    
+    padding: 12px 25px;
+    background: rgba(255,255,255,0.14);
+    border-radius: 20px;
+    text-align: center;
+
+    color: white;
+    font-size: 15px;
+    line-height: 1.45;
+
+    backdrop-filter: blur(8px);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+
+
